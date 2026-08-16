@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Checkout | Kenya iPhone Shop</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="topbar"><div class="container nav"><a class="brand" href="index.html"><img src="assets/kenya-iphone-shop-logo.png" alt="Kenya iPhone Shop"></a><nav><a href="index.html">Home</a><a href="index.html#iphones">Continue shopping</a></nav></div></header>
+<main class="checkout-page"><div class="container checkout-grid">
+<section class="form-card">
+<span class="eyebrow">SECURE ORDER FORM</span><h1>Your details</h1><p class="muted">Enter your delivery details so we can contact you about the order.</p>
+<form id="orderForm">
+<label>Full name<input required name="name" autocomplete="name" placeholder="Your full name"></label>
+<label>Gmail / Email<input required type="email" name="email" autocomplete="email" placeholder="you@gmail.com"></label>
+<label>Phone number<input required type="tel" name="phone" autocomplete="tel" placeholder="07XX XXX XXX"></label>
+<label>County<input required name="county" placeholder="e.g. Nairobi"></label>
+<label>Town / Location<input required name="location" placeholder="e.g. CBD, Westlands"></label>
+<label>Delivery notes <span class="optional">optional</span><textarea name="notes" placeholder="Apartment, landmark, preferred delivery time..."></textarea></label>
+<button class="btn btn-orange full" type="submit">Continue to WhatsApp</button>
+<p class="small">No online payment is taken here. After submitting your details, chat with us on WhatsApp to confirm the order, delivery, final price and any possible discount.</p>
+</form>
+</section>
+<aside class="summary-card"><span class="eyebrow">ORDER SUMMARY</span><div id="orderSummary"></div><div class="summary-total"><span>Total</span><strong id="total">KSh 0</strong></div></aside>
+</div></main>
+<div id="successModal" class="modal hidden"><div class="modal-box"><div class="success-icon">✓</div><h2>Order details received</h2><p>Your order details are ready. Chat with us to confirm availability, delivery, final price and any possible discount before you pay.</p><a id="waOrder" class="btn btn-orange full" href="https://wa.me/254725358095" target="_blank" rel="noopener">Chat with us on WhatsApp</a><a class="phone-link" href="tel:+254725358095">Call 0725 358 095</a><button class="text-btn" onclick="closeModal()">Close</button></div></div>
+<script src="script.js"></script><script>renderCheckout();</script>
+</body></html>
